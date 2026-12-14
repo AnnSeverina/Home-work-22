@@ -139,7 +139,7 @@ const hobbies2 = hobbies.filter((item, idx) => {
 console.log(hobbies2);
 
 const nameSkills = employees.map(
-  ({ name, skills }) => `${name}: ${skills.join(',')}`
+  ({ name, skills }) => `${name}: ${skills.join(', ')}`
 );
 console.log(nameSkills);
 
